@@ -37,8 +37,8 @@
 |[Cevap Parametreleri (200 = Başarılı)	](#_toc101346629) | 23|
 |[Hatalı Dönüş Parametreleri	](#_toc101346630) | 23|
 |[Servislerde Kullanılacak Bilgiler	](#_toc101346631) | 24|
-|[Sendeo Statü Listesi	](#_toc101346632) | 24|
-|[Sendeo İl ve İlçe Listesi	](#_toc101346633) | 26|
+|[Kolaygelsin Statü Listesi	](#_toc101346632) | 24|
+|[Kolaygelsin İl ve İlçe Listesi	](#_toc101346633) | 26|
 |[Delivery Type Request Örnekleri	](#_toc101346634) | 28|
 |[Kod Örnekleri	](#_toc101346635) | 28|
 
@@ -78,7 +78,7 @@ Bu doküman, Kolaygelsin web servis entegrasyonları için hazırlanmıştır. <
  
 # <a name="_toc101346604"></a>Genel Bilgiler
 
-Kolaygelsin API erişim adresi <https://apisendeo-preprod.klyglsn.com> üzerinden çalışmaktadır. (API adresi tarayıcıda açılmaz)   
+Kolaygelsin API erişim adresi <https://apiintg-preprod.klyglsn.com> üzerinden çalışmaktadır. (API adresi tarayıcıda açılmaz)   
 
 Servislerin kullanılması için müşteri bazlı token alınması gerekmektedir. Bu bilgi Token/LoginAES servisi üzerinden müşteri bazlı alınmaktadır. “BEARER” token kullanılmaktadır. Token expire süremiz 20 saattir. Bu süre bitiminde yeniden token alınması gerekmektedir. Erişimde TLS 1.2 kullanılmalıdır.
 
@@ -113,16 +113,16 @@ Canlı APi Bilgilerinin tanımı aşağıdaki gibi yapılması gerekmektedir.
 
 # <a name="_toc101346605"></a>Generic Kargo Entegrasyon 
 
-Sendeo kargo entegrasyonu çalışma prensibi, müşterinin giden kargoları için web servis ile göndermiş olduğu bilgilerin kullanılarak Sendeo tarafında toplama işleminin yapılarak, gönderinin oluşturulmasıdır. 
+Kolaygelsin kargo entegrasyonu çalışma prensibi, müşterinin giden kargoları için web servis ile göndermiş olduğu bilgilerin kullanılarak Kolaygelsin tarafında toplama işleminin yapılarak, gönderinin oluşturulmasıdır. 
 
-Generic Web servis entegrasyonu ile müşterimiz kendi etiketi üzerinde barkodunu oluşturduğu tekil bir numara (refernceNo) ile ya da Sendeo taşıma barkodunu oluşturarak entegrasyon gerçekleştirebilir.
+Generic Web servis entegrasyonu ile müşterimiz kendi etiketi üzerinde barkodunu oluşturduğu tekil bir numara (refernceNo) ile ya da Kolaygelsin taşıma barkodunu oluşturarak entegrasyon gerçekleştirebilir.
 
 Gönderi toplama işlemi için tekil bir numara (referenceNo) oluşturulur. Oluşturduğu tekil numara ile gönderilerin tüm statülerini takip edebilir. Web servisten dönen parametrik takip linkini kullanarak link üzerinden gönderinin takibi son kullanıcı tarafında yapılabilir.
 
 
 #### ***Generic Kargo Entegrasyonu iş akışı:***
 
-1. Müşteri gönderilerine ait verileri “SetDelivery” ile Sendeo sistemine aktarır.
+1. Müşteri gönderilerine ait verileri “SetDelivery” ile Kolaygelsin sistemine aktarır.
 1. “SetDelivery” servisindeki cityId ve districtId bilgilerini “GetCityDistricts” servisinden sorgulayabilirsiniz. GetCityDistricts servisinden il ismine ya da il/ilçe ismine göre sorgulama yapılarak il ve ilçe kodlarına ulaşılabilir. Doküman içerisinde detayı anlatılmaktadır.
 1. Sisteme aktarılan verilerdeki ReferenceNo bilgisi oluşturulan barkod üzerinde bulunması gerekmektedir. 
 1. Fiziken toplama işlemi yapılmadan önce veri “CancelDelivery” ile iptal edilmesi mümkündür. Toplama işlemi yapılmış olan iş emirleri için iptal işlemi gerçekleştirilememektedir. Gönderi düzenlenmesi sonrasında taşıma süreci başladığı için iptal işlemi gerçekleştirilemez.
