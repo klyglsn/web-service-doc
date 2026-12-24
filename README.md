@@ -162,19 +162,19 @@ Bu servislerin ana kullanım amaçları kısa özetlerle aşağıdaki gibidir:
 
 #### GetCityDistricts
 
-Gönderici ve alıcı müşteriye ait adreslerde Setdelivery servisine iletilecek il ve ilçe kodları bilgisinin sorgulandığı web servistir. İl adı ya da il/ilçe adı ile sorgulama yapılabilmektedir. https://apisendeo-preprod.klyglsn.com/api/Cargo/GetCityDistricts parametreler CityName=&DistrictName= 
+Gönderici ve alıcı müşteriye ait adreslerde Setdelivery servisine iletilecek il ve ilçe kodları bilgisinin sorgulandığı web servistir. İl adı ya da il/ilçe adı ile sorgulama yapılabilmektedir.  https://apiintg-preprod.klyglsn.com/api/Cargo/GetCityDistricts parametreler CityName=&DistrictName= 
 
 #### SETDELIVERY
 
-Müşterilerin Sendeo’ya istek atarak Gönderi/İş Emri oluşturulması sağlar.
+Müşterilerin Kolaygelsin tarafına istek atarak Gönderi/İş Emri oluşturulması sağlar.
 
 #### TRACKDELIVERY
 
-Müşterilerin Sendeo’ya istek atarak daha önce oluşturduğu Gönderinin farklı bilgilerle takibini sağlar.
+Müşterilerin Kolaygelsin tarafına istek atarak daha önce oluşturduğu Gönderinin farklı bilgilerle takibini sağlar.
 
 #### CANCELDELIVERY
 
-Müşterilerin Sendeo’ya istek atarak daha önce oluşturduğu Gönderi/İş Emri’ni iptal etmesini sağlar.
+Müşterilerin Kolaygelsin tarafına istek atarak daha önce oluşturduğu Gönderi/İş Emri’ni iptal etmesini sağlar.
 
 #### CARGOMEASUREMENTUPDATE
 
@@ -183,7 +183,7 @@ Müşterilerin Kolaygelsin’e istek atarak daha önce oluşturduğu Gönderi/İ
 #### GetCargoList
 Bearer token ile  Post  metodu ile  request içerisinde "ShipmentStartDate"  ve "ShipmentEndDate" alanlarına tarih detayı verilerek istek atılmalır. Dönen response da ise belirtilen tarih aralıklarına ait sipariş numları dönmektedir. 
 Örnek Request
-https://apisendeo-preprod.klyglsn.com/api/Cargo/GetCargoList
+https://apiintg-preprod.klyglsn.com/api/Cargo/GetCargoList
 {
     "ShipmentStartDate": "2023-01-01T13:14:17.555Z" ,
     "ShipmentEndDate": "2023-03-07T13:14:17. "2023-03-07T13:14:17.555Z" ,
