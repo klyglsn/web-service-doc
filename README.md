@@ -469,7 +469,7 @@ Post metodu ile çalışır.
 ## <a name="_toc101346627"></a>GETBARCODE
 SETDELIVERY metodu ile daha önce oluşturulmuş gönderinin barkodunu barkod tipi ve referans numarası kullanarak almayı sağlayan servistir.
 
-https://apisendeo-preprod.klyglsn.com/api/Cargo/GETBARCODE 
+https://apiintg-preprod.klyglsn.com/api/Cargo/GETBARCODE 
 {
   "barcodeLabelType": 2,
   "referenceNo": "8880027245251060"
@@ -569,9 +569,9 @@ Post metodu ile çalışır.
 
 İl ilçe ismi var ise aşağıdaki gibi sorgulanabilir.
 
-https://apisendeo-preprod.klyglsn.com/api/Cargo/GetCityDistricts?CityName=kastamonu&DistrictName=merkez
+https://apiintg-preprod.klyglsn.com/api/Cargo/GetCityDistricts?CityName=kastamonu&DistrictName=merkez
  
-https://apisendeo-preprod.klyglsn.com/api/Cargo/GetCityDistricts?CityName=izmir
+https://apiintg-preprod.klyglsn.com/api/Cargo/GetCityDistricts?CityName=izmir
 
 Request iletirken isterseniz CityName verebilirsiniz ve tüm ilçeleri alabilirsiniz. İsterseniz CityName ve DistrictName vererek istediğiniz ilçenin kodunu alabilirsiniz
 
